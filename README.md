@@ -2,7 +2,7 @@
 
 ###  Computer Science Student | Full-Stack Developer | AI Enthusiast
 
-I'm a Computer Science student from Pakistan passionate about building intelligent applications, solving real-world problems, and continuously learning new technologies.
+I'm a Computer Science student from Information Technology University Punjab (ITU Punjab) passionate about building intelligent applications, solving real-world problems, and continuously learning new technologies.
 
 ---
 
