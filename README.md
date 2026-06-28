@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Afaq Ahmad
 
-###  Computer Science Student | Full-Stack Developer | AI Enthusiast
+###  Computer Science Student | Python Developer | Backend Engineer
 
 I'm a Computer Science student from Information Technology University Punjab (ITU Punjab) passionate about building intelligent applications, solving real-world problems, and continuously learning new technologies.
 
@@ -10,8 +10,9 @@ I'm a Computer Science student from Information Technology University Punjab (IT
 
 * 🎓 Computer Science Student
 * 🐍 Python Developer
-* 🌐 Full-Stack Web Developer
-* 🤖 Interested in Artificial Intelligence and Python Automation
+* 💎 Ruby On Rails (ROR)
+* 🌐 Backend Engineer
+* 🤖 Interested in Artificial Intelligence and Automation
 * 📚 Experinced in Web Scraping and Automation
 
 ---
